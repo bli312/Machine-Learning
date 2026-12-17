@@ -1,0 +1,29 @@
+# Virtual environments
+cse142_venv/
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+**/.DS_Store
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Local archives (kept locally, excluded from GitHub)
+*.zip
+
